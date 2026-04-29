@@ -1,0 +1,22 @@
+# 虚拟环境
+.venv/
+venv/
+agent-env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 临时测试文件
+_test_*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
